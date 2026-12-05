@@ -104,7 +104,6 @@ I build software that works end to end: published mobile apps, machine learning 
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=akashkumarnondi2001&show_icons=true&hide_border=true" height="150" alt="GitHub stats"/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=akashkumarnondi2001&hide_border=true" height="150" alt="GitHub streak"/>
 </p>
 
