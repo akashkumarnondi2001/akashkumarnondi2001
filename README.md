@@ -28,8 +28,8 @@ I build software that works end to end: published mobile apps, machine learning 
 
 ## 📄 Published Research
 
-*Speech Emotion Recognition from Audio Data Using LSTM Model*<br/>
-IJACSA, Vol. 16, No. 7, 2025 · MFCC + TimeDistributed LSTM
+**Speech Emotion Recognition from Audio Data Using LSTM Model**
+*International Journal of Advanced Computer Science and Applications (IJACSA), Vol. 16, No. 7, 2025*
 
 [![DOI](https://img.shields.io/badge/DOI-10.14569%2FIJACSA.2025.0160726-blue?style=flat-square)](https://doi.org/10.14569/IJACSA.2025.0160726)
 
