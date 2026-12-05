@@ -31,14 +31,8 @@ I build software that works end to end: published mobile apps, machine learning 
 **Speech Emotion Recognition from Audio Data Using LSTM Model**  
 *International Journal of Advanced Computer Science and Applications (IJACSA), Vol. 16, No. 7, 2025*
 
-| Dataset | Accuracy |
-| :--- | :--- |
-| **TESS** | **98.05%** |
-| **RAVDESS** | **91.25%** |
-| **Combined** | **87.66%** |
-
 **Method:** MFCC audio features (`n_mfcc=13`) + TimeDistributed LSTM network with a Tkinter desktop GUI.  
-🔗 [Read Publication](https://thesai.org) · [Source Code](https://github.com) · **DOI:** `10.14569/IJACSA.2025.0160726`
+🔗 [Read Publication](https://thesai.org) · **DOI:** `10.14569/IJACSA.2025.0160726`
 
 ---
 
@@ -108,7 +102,8 @@ I build software that works end to end: published mobile apps, machine learning 
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://herokuapp.com" height="150" alt="GitHub streak"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=akashkumarnondi2001&show_icons=true&hide_border=true" height="150" alt="GitHub stats"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=akashkumarnondi2001&hide_border=true" height="150" alt="GitHub streak"/>
 </p>
 
 ---
