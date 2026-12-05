@@ -110,11 +110,4 @@ I build software that works end to end: published mobile apps, machine learning 
 
 ---
 
-<p align="center">
-  <b>Open to Werkstudent roles:</b>
-  <a href="mailto:akash.nondi2001@gmail.com">Email</a> · <a href="https://linkedin.com/in/akash-nondi-360738450">LinkedIn</a>
-</p>
-  
----
-
 <p align="center"><i>Danke fürs Vorbeischauen! Thanks for stopping by. ⭐</i></p>
