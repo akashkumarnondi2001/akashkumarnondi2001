@@ -6,7 +6,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Open%20to-Werkstudent%20%2F%20Internship-brightgreen?style=for-the-badge" alt="Open to work"/>
-  <img src="https://img.shields.io/badge/Location-Darmstadt%2C%20Germany-blue?style=for-the-badge" alt="Location"/>
+  <img src="https://img.shields.io/badge/Location-Heidelberg%2C%20Germany-blue?style=for-the-badge" alt="Location"/>
 </p>
 
 <p align="center">
