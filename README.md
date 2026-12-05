@@ -1,52 +1,126 @@
-### Hi there, I'm Akash Kumar Nondi 👋
+<h1 align="center">Hi, I'm Akash Kumar Nondi 👋</h1>
 
-I am an **M.Sc. Computer Science** student at **Technische Universität Darmstadt** with hands-on experience building mobile applications, AI/ML pipelines, full-stack web apps, and embedded IoT systems. I am currently seeking **Working Student (Werkstudent)** or **Internship** roles in **Software Development, AI/ML, or Mobile/Web Development** in Germany.
+<p align="center">
+  <b>M.Sc. Computer Science @ TU Darmstadt</b> · Software Development · AI/ML · Mobile & Web
+</p>
 
----
+<p align="center">
+  <img src="https://img.shields.io/badge/Open%20to-Werkstudent%20%2F%20Internship-brightgreen?style=for-the-badge" alt="Open to work"/>
+  <img src="https://img.shields.io/badge/Location-Darmstadt%2C%20Germany-blue?style=for-the-badge" alt="Location"/>
+</p>
 
-### 📄 Published Research
-
-* **Speech Emotion Recognition from Audio Data Using LSTM Model**  
-  Published in the *International Journal of Advanced Computer Science and Applications (IJACSA)*, Vol. 16, No. 7 (2025). Achieved **98.05%** accuracy on TESS and **91.25%** on RAVDESS datasets using MFCC audio features and a TimeDistributed LSTM network.  
-  [Read Publication](https://thesai.org) | [Source Code](https://github.com) | *DOI:* `10.14569/IJACSA.2025.0160726`
-
----
-
-### 🚀 Featured Projects
-
-* 🎤 **[Real-Time Speech Emotion Recognition](https://github.com)**  
-  A multi-threaded desktop application capturing live microphone audio (`PyAudio`) and extracting MFCC, Chroma, and Mel features (`Librosa`) to classify human emotions in real time via an `MLPClassifier`.  
-  *Tech Stack:* `Python` • `Scikit-learn` • `Librosa` • `PyAudio` • `Tkinter`
-
-* 🍅 **[Tomato Leaf Disease Classification (VGG16)](https://github.com)**  
-  A multiclass computer vision pipeline classifying 8 tomato leaf disease categories using Transfer Learning with a pre-trained VGG16 convolutional neural network.  
-  *Tech Stack:* `Python` • `TensorFlow` • `Keras` • `VGG16` • `Computer Vision`
-
-* 📰 **[Fake News Detection using NLP](https://github.com)**  
-  An NLP and machine learning classification pipeline utilizing Porter Stemming, stopword removal, TF-IDF vectorization, and Logistic Regression on 20,800+ news articles.  
-  *Tech Stack:* `Python` • `NLTK` • `Scikit-learn` • `Pandas` • `TF-IDF`
-
-* 💓 **[IoT Health Monitoring System](https://github.com)**  
-  An embedded IoT pulse oximeter built on an ESP8266 microcontroller and MAX30100 sensor, serving a live AJAX-powered web dashboard for real-time Heart Rate (BPM) and SpO2 monitoring.  
-  *Tech Stack:* `C++` • `ESP8266` • `Arduino` • `MAX30100` • `AJAX`
-
-* 📚 **[Book Review & Reading List Web App](https://github.com)**  
-  A responsive frontend web application enabling users to explore books, inspect ratings and reviews, and manage reading wishlists.  
-  *Tech Stack:* `React` • `Vite` • `Tailwind CSS` • `JavaScript`
+<p align="center">
+  <a href="mailto:akash.nondi2001@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/akash-nondi-360738450"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://google.com"><img src="https://shields.io" alt="Google Play"/></a>
+</p>
 
 ---
 
-### 🛠️ Technical Skills
+## 👨‍💻 About Me
 
-* **Languages:** Python, Dart, Java, C++, C, PHP, JavaScript, SQL
-* **AI, ML & Data Science:** TensorFlow, Keras, Scikit-learn, NLTK, Librosa, Pandas, NumPy, Computer Vision (CNN, VGG16), NLP, LSTM
-* **Mobile & Web Development:** Flutter, React, Vite, Tailwind CSS, HTML5, CSS3, Bootstrap
-* **Embedded & IoT:** ESP8266, Arduino, MAX30100 Pulse Oximeter, I2C, AJAX
-* **Databases & Backend:** Firebase (Auth, Firestore), MySQL, JDBC, Git & GitHub
+I build software that works end to end: published mobile apps, machine learning pipelines, full-stack web apps, and embedded IoT systems. I am a Master's student in Computer Science at **Technische Universität Darmstadt** and a **published researcher** in speech emotion recognition.
+
+🎯 **Looking for:** Working Student (*Werkstudent*) or Internship roles in **Software Development, AI/ML, or Mobile/Web Development** in Germany.
+
+🔭 **Currently:** Building and shipping projects across AI, mobile, and web engineering while studying in Darmstadt.
 
 ---
 
-### 📫 Connect With Me
+## 📄 Published Research
 
-* **Email:** akash.nondi2001@gmail.com
-* **LinkedIn:** [linkedin.com/in/akash-nondi-360738450](https://linkedin.com)
+**Speech Emotion Recognition from Audio Data Using LSTM Model**  
+*International Journal of Advanced Computer Science and Applications (IJACSA), Vol. 16, No. 7, 2025*
+
+| Dataset | Accuracy |
+| :--- | :--- |
+| **TESS** | **98.05%** |
+| **RAVDESS** | **91.25%** |
+| **Combined** | **87.66%** |
+
+**Method:** MFCC audio features (`n_mfcc=13`) + TimeDistributed LSTM network with a Tkinter desktop GUI.  
+🔗 [Read Publication](https://thesai.org) · [Source Code](https://github.com) · **DOI:** `10.14569/IJACSA.2025.0160726`
+
+---
+
+## 🚀 Featured Projects
+
+| Project | What it does | Tech |
+| :--- | :--- | :--- |
+| 📱 [**AnnO — Community App**](https://google.com) | Published Google Play Android app for local buy/sell, rentals, peer-to-peer delivery, lost & found, donations, and jobs *(private repo)*. | `Dart` `Flutter` `Firebase` |
+| 🎤 [**Real-Time Speech Emotion Recognition**](https://github.com) | Multi-threaded desktop app capturing live microphone audio, extracting MFCC, Chroma, and Mel features, and classifying emotions in real time. | `Python` `Scikit-learn` `Librosa` `PyAudio` `Tkinter` |
+| 🍅 [**Tomato Leaf Disease Classification**](https://github.com) | Multiclass computer vision pipeline classifying 8 tomato leaf disease categories using Transfer Learning with VGG16. | `Python` `TensorFlow` `Keras` `VGG16` |
+| 📰 [**Fake News Detection (NLP)**](https://github.com) | Text classification pipeline (stemming, stopword removal, TF-IDF, Logistic Regression) trained on 20,800+ articles. | `Python` `NLTK` `Scikit-learn` `Pandas` |
+| 💓 [**IoT Health Monitoring System**](https://github.com) | ESP8266 + MAX30100 pulse oximeter hosting a live AJAX web dashboard for real-time Heart Rate (BPM) and SpO2 tracking. | `C++` `ESP8266` `Arduino` `AJAX` |
+| 📚 [**Book Review & Reading List App**](https://github.com) | Responsive web app to browse books, inspect ratings and reviews, and manage a reading wishlist. | `React` `Vite` `Tailwind CSS` `JavaScript` |
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+
+**AI / ML / Data**  
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+`NLTK` `Librosa` `CNN` `LSTM` `NLP` `Computer Vision`
+
+**Mobile & Web**  
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
+
+**Backend, Databases & Tools**  
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+`JDBC`
+
+**Embedded & IoT**  
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat&logo=arduino&logoColor=white)
+`ESP8266` `MAX30100` `I2C`
+
+---
+
+## 🌍 Languages
+
+- **Bengali:** Native
+- **English:** Fluent / Professional working proficiency
+- **German:** Learning (A2)
+
+---
+
+## 📊 GitHub Activity
+
+<p align="center">
+  <img src="https://herokuapp.com" height="150" alt="GitHub streak"/>
+</p>
+
+---
+
+## 📫 Let's Connect
+
+I'm happy to talk about *Werkstudent* and internship opportunities in Germany.
+
+- 📧 **Email:** [akash.nondi2001@gmail.com](mailto:akash.nondi2001@gmail.com)
+- 💼 **LinkedIn:** [linkedin.com/in/akash-nondi-360738450](https://www.linkedin.com/in/akash-nondi-360738450)
+  
+---
+
+<p align="center"><i>Danke fürs Vorbeischauen! Thanks for stopping by. ⭐</i></p>
