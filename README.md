@@ -105,7 +105,7 @@ I build software that works end to end: published mobile apps, machine learning 
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=akashkumarnondi2001&theme=transparent)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=akashkumarnondi2001&theme=transparent&hide_border=true)](https://git.io/streak-stats)
 
 </div>
 
