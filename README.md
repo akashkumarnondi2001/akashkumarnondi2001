@@ -103,11 +103,9 @@ I build software that works end to end: published mobile apps, machine learning 
 
 ## 📊 GitHub Activity
 
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=akashkumarnondi2001)](https://git.io/streak-stats)
-
-</div>
+<p align="center">
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=akashkumarnondi2001&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats"/>
+</p>
 
 ---
 
