@@ -110,12 +110,10 @@ I build software that works end to end: published mobile apps, machine learning 
 
 ---
 
-## 📫 Let's Connect
-
-I'm happy to talk about *Werkstudent* and internship opportunities in Germany.
-
-- 📧 **Email:** [akash.nondi2001@gmail.com](mailto:akash.nondi2001@gmail.com)
-- 💼 **LinkedIn:** [linkedin.com/in/akash-nondi-360738450](https://www.linkedin.com/in/akash-nondi-360738450)
+<p align="center">
+  <b>Open to Werkstudent roles:</b>
+  <a href="mailto:akash.nondi2001@gmail.com">Email</a> · <a href="https://linkedin.com/in/akash-nondi-360738450">LinkedIn</a>
+</p>
   
 ---
 
