@@ -43,7 +43,7 @@ I build software that works end to end: published mobile apps, machine learning 
 | 🎤 [**Real-Time Speech Emotion Recognition**](https://github.com/akashkumarnondi2001/realtime-speech-emotion-recognition) | Multi-threaded desktop app capturing live microphone audio, extracting MFCC, Chroma, and Mel features, and classifying emotions in real time. | `Python` `Scikit-learn` `Librosa` `PyAudio` `Tkinter` |
 | 🍅 [**Tomato Leaf Disease Classification**](https://github.com) | Multiclass computer vision pipeline classifying 8 tomato leaf disease categories using Transfer Learning with VGG16. | `Python` `TensorFlow` `Keras` `VGG16` |
 | 📰 [**Fake News Detection (NLP)**](https://github.com) | Text classification pipeline (stemming, stopword removal, TF-IDF, Logistic Regression) trained on 20,800+ articles. | `Python` `NLTK` `Scikit-learn` `Pandas` |
-| 💓 [**IoT Health Monitoring System**](https://github.com) | ESP8266 + MAX30100 pulse oximeter hosting a live AJAX web dashboard for real-time Heart Rate (BPM) and SpO2 tracking. | `C++` `ESP8266` `Arduino` `AJAX` |
+| 💓 [**IoT Health Monitoring System**]([https://github.com](https://github.com/akashkumarnondi2001/iot-health-monitoring-esp8266)) | ESP8266 + MAX30100 pulse oximeter hosting a live AJAX web dashboard for real-time Heart Rate (BPM) and SpO2 tracking. | `C++` `ESP8266` `Arduino` `AJAX` |
 | 📚 [**Book Review & Reading List App**](https://github.com) | Responsive web app to browse books, inspect ratings and reviews, and manage a reading wishlist. | `React` `Vite` `Tailwind CSS` `JavaScript` |
 
 ---
