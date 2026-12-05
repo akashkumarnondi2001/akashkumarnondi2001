@@ -103,9 +103,11 @@ I build software that works end to end: published mobile apps, machine learning 
 
 ## 📊 GitHub Activity
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=akashkumarnondi2001&hide_border=true" height="150" alt="GitHub streak"/>
-</p>
+<div align="center">
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=akashkumarnondi2001&theme=dark&card_height=150)](https://git.io/streak-stats)
+
+</div>
 
 ---
 
