@@ -94,9 +94,9 @@ I build software that works end to end: published mobile apps, machine learning 
 ## 🌍 Languages
 
 <p align="center">
-  <img src="https://shields.io🇧🇩%20Bengali-Native-006A4E?style=for-the-badge" alt="Bengali"/>
-  <img src="https://shields.io🇬🇧%20English-Professional-012169?style=for-the-badge" alt="English"/>
-  <img src="https://shields.io🇩🇪%20German-A2%20(Learning)-DD0000?style=for-the-badge" alt="German"/>
+  <img src="https://img.shields.io/badge/🇧🇩%20Bengali-Native-006A4E?style=for-the-badge" alt="Bengali"/>
+  <img src="https://img.shields.io/badge/🇬🇧%20English-Professional-012169?style=for-the-badge" alt="English"/>
+  <img src="https://img.shields.io/badge/🇩🇪%20German-A2-DD0000?style=for-the-badge" alt="German"/>
 </p>
 
 ---
