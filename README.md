@@ -39,7 +39,7 @@ I build software that works end to end: published mobile apps, machine learning 
 
 | Project | What it does | Tech |
 | :--- | :--- | :--- |
-| 📱 [**AnnO — Community App**](https://google.com) | Published Google Play Android app for local buy/sell, rentals, peer-to-peer delivery, lost & found, donations, and jobs *(private repo)*. | `Dart` `Flutter` `Firebase` |
+| 📱 [**AnnO — Community App**](https://play.google.com/store/apps/details?id=com.akashkumarnondi.anno&utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAadu_D5AXEvICU_ESPZPP0b7joo3Md38HwZ7Nn7VLwugzMyDa8CCnvB9_p9nlw_aem_2o5-ddxaZoXHpLTIe3iWIg) | Published Google Play Android app for local buy/sell, rentals, peer-to-peer delivery, lost & found, donations, and jobs *(private repo)*. | `Dart` `Flutter` `Firebase` |
 | 🎤 [**Real-Time Speech Emotion Recognition**](https://github.com) | Multi-threaded desktop app capturing live microphone audio, extracting MFCC, Chroma, and Mel features, and classifying emotions in real time. | `Python` `Scikit-learn` `Librosa` `PyAudio` `Tkinter` |
 | 🍅 [**Tomato Leaf Disease Classification**](https://github.com) | Multiclass computer vision pipeline classifying 8 tomato leaf disease categories using Transfer Learning with VGG16. | `Python` `TensorFlow` `Keras` `VGG16` |
 | 📰 [**Fake News Detection (NLP)**](https://github.com) | Text classification pipeline (stemming, stopword removal, TF-IDF, Logistic Regression) trained on 20,800+ articles. | `Python` `NLTK` `Scikit-learn` `Pandas` |
